@@ -70,7 +70,9 @@
     }
 
     var perPage = parseFloat(paper.value);
-    var thickness = round2(pages.value * perPage);
+    // Hitung dengan bilangan bulat (satuan 0.0001 mm) agar bebas galat desimal
+    var units = Math.round(perPage * 10000);
+    var thickness = Math.round((pages.value * units) / 100) / 100;
     var text = format(thickness);
 
     resultEl.textContent = text;
@@ -84,7 +86,7 @@
 
     formulaEl.innerHTML =
       pages.value.toLocaleString("id-ID") + " halaman &times; " +
-      perPage.toFixed(2) + " mm (" + paper.getAttribute("data-name") + ") = " +
+      paper.value + " mm (" + paper.getAttribute("data-name") + ") = " +
       "<strong>" + text + " mm</strong>";
 
     // Ilustrasi: 4px per mm, dibatasi 4px - 240px
