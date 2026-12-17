@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator Ketebalan Punggung Buku</title>
+  <meta name="description" content="Hitung perkiraan ketebalan punggung buku dari jumlah halaman dan jenis kertas (HVS 80gr dan HVS 100gr).">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Mukta:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <main id="top">
+
+    <!-- ============ KALKULATOR ============ -->
+    <section class="section" id="kalkulator">
+      <div class="container">
+        <h1 class="section-title page-title">Ketebalan Punggung Buku</h1>
+        <p class="lead page-lead">Masukkan jumlah halaman lalu pilih jenis bahan kertas untuk mengetahui perkiraan ketebalan punggung buku Anda.</p>
+
+        <div class="calc-card">
+          <div class="calc-row">
+            <div class="field">
+              <label for="pages" class="field-label">Jumlah Halaman (lembar)</label>
+              <input type="number" id="pages" class="input" placeholder="cth. 200"
+                     min="1" step="1" inputmode="numeric" autocomplete="off">
+              <p class="field-error" id="pagesError" role="alert" hidden>Masukkan angka bulat lebih dari 0.</p>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="resultLabel">Hasil Ketebalan Punggung</span>
+              <div class="result" aria-labelledby="resultLabel">
+                <output id="result" class="result-value is-empty" aria-live="polite">&mdash;</output>
+                <span class="result-unit">mm</span>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="papers">
+            <legend class="field-label">Pilih Jenis Bahan Kertas</legend>
+
+            <div class="paper-grid">
+              <!-- Untuk menambah jenis kertas: salin satu <label> dan ubah value (mm per halaman) serta namanya -->
+              <label class="paper">
+                <input type="radio" name="paper" value="0.05" data-name="HVS 80gr">
+                <span class="paper-check" aria-hidden="true"></span>
+                <span class="paper-icon" aria-hidden="true"></span>
+                <span class="paper-name">HVS 80gr</span>
+                <span class="paper-meta">0.05 mm / halaman</span>
+              </label>
+
+              <label class="paper">
+                <input type="radio" name="paper" value="0.06" data-name="HVS 100gr">
+                <span class="paper-check" aria-hidden="true"></span>
+                <span class="paper-icon" aria-hidden="true"></span>
+                <span class="paper-name">HVS 100gr</span>
+                <span class="paper-meta">0.06 mm / halaman</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="calc-foot">
+            <p class="formula" id="formula">Isi jumlah halaman dan pilih jenis kertas untuk melihat hasil.</p>
+            <button type="button" class="btn btn-outline" id="resetBtn">Reset</button>
+          </div>
+
+          <div class="spine-preview" aria-hidden="true">
+            <div class="spine-book" id="spineBook">
+              <span class="spine-cover"></span>
+              <span class="spine" id="spine"></span>
+            </div>
+            <span class="spine-caption">Ilustrasi punggung buku</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <p>2026 arieftriardi</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
