@@ -182,8 +182,8 @@ h1, h2, h3, h4 {
 }
 .paper-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
 }
 .paper {
   position: relative;
@@ -191,7 +191,7 @@ h1, h2, h3, h4 {
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  padding: 28px 16px 24px;
+  padding: 28px 10px 24px;
   background: var(--white);
   border: 2px solid transparent;
   cursor: pointer;
@@ -222,12 +222,14 @@ h1, h2, h3, h4 {
 }
 .paper-name {
   font-family: var(--font-head);
-  font-size: 20px;
+  font-size: 15px;
+  white-space: nowrap;
   font-weight: 700;
   line-height: 1.2;
 }
 .paper-meta {
-  font-size: 13px;
+  font-size: 12px;
+  white-space: nowrap;
   color: var(--muted);
 }
 .paper-check {
@@ -283,11 +285,13 @@ h1, h2, h3, h4 {
 }
 .spine-book {
   display: flex;
+  max-width: 100%;
   align-items: stretch;
   height: 150px;
 }
 .spine-cover {
   width: 104px;
+  flex-shrink: 0;
   background: var(--white);
   border: 1px solid var(--line);
   border-right: 0;
@@ -327,6 +331,7 @@ h1, h2, h3, h4 {
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .calc-row { grid-template-columns: 1fr; }
+  .paper-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 600px) {
@@ -336,7 +341,7 @@ h1, h2, h3, h4 {
   .calc-card { padding: 24px 18px; }
   .paper-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .paper { padding: 22px 10px 18px; }
-  .paper-name { font-size: 18px; }
+  .paper-name { font-size: 15px; }
   .calc-foot { flex-direction: column; align-items: stretch; text-align: center; }
 }
 
