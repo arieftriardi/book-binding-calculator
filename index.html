@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kalkulator Ketebalan Punggung Buku</title>
-  <meta name="description" content="Hitung perkiraan ketebalan punggung buku dari jumlah halaman dan jenis kertas (HVS 80gr dan HVS 100gr).">
+  <meta name="description" content="Hitung perkiraan ketebalan punggung buku dari jumlah halaman dan jenis kertas (HVS, Concoard, Art Paper, Matte Paper, Art Carton).">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,43 +47,75 @@
             <div class="paper-grid">
               <!-- Untuk menambah jenis kertas: salin satu <label> dan ubah value (mm per halaman) serta namanya -->
               <label class="paper">
-                <input type="radio" name="paper" value="0.05" data-name="HVS 80gr">
+                <input type="radio" name="paper" value="0.05" data-name="HVS 80 Gsm">
                 <span class="paper-check" aria-hidden="true"></span>
                 <span class="paper-icon" aria-hidden="true"></span>
-                <span class="paper-name">HVS 80gr</span>
+                <span class="paper-name">HVS 80 Gsm</span>
                 <span class="paper-meta">0.05 mm / halaman</span>
               </label>
 
               <label class="paper">
-                <input type="radio" name="paper" value="0.06" data-name="HVS 100gr">
+                <input type="radio" name="paper" value="0.06" data-name="HVS 100 Gsm">
                 <span class="paper-check" aria-hidden="true"></span>
                 <span class="paper-icon" aria-hidden="true"></span>
-                <span class="paper-name">HVS 100gr</span>
+                <span class="paper-name">HVS 100 Gsm</span>
                 <span class="paper-meta">0.06 mm / halaman</span>
               </label>
 
               <label class="paper">
-                <input type="radio" name="paper" value="0.075" data-name="Concoard 90gr">
+                <input type="radio" name="paper" value="0.075" data-name="Concoard 90 Gsm">
                 <span class="paper-check" aria-hidden="true"></span>
                 <span class="paper-icon" aria-hidden="true"></span>
-                <span class="paper-name">Concoard 90gr</span>
+                <span class="paper-name">Concoard 90 Gsm</span>
                 <span class="paper-meta">0.075 mm / halaman</span>
               </label>
 
               <label class="paper">
-                <input type="radio" name="paper" value="0.05" data-name="Art Paper 120gr">
+                <input type="radio" name="paper" value="0.05" data-name="Art Paper 120 Gsm">
                 <span class="paper-check" aria-hidden="true"></span>
                 <span class="paper-icon" aria-hidden="true"></span>
-                <span class="paper-name">Art Paper 120gr</span>
+                <span class="paper-name">Art Paper 120 Gsm</span>
                 <span class="paper-meta">0.05 mm / halaman</span>
               </label>
 
               <label class="paper">
-                <input type="radio" name="paper" value="0.07" data-name="Art Paper 150gr">
+                <input type="radio" name="paper" value="0.07" data-name="Art Paper 150 Gsm">
                 <span class="paper-check" aria-hidden="true"></span>
                 <span class="paper-icon" aria-hidden="true"></span>
-                <span class="paper-name">Art Paper 150gr</span>
+                <span class="paper-name">Art Paper 150 Gsm</span>
                 <span class="paper-meta">0.07 mm / halaman</span>
+              </label>
+
+              <label class="paper">
+                <input type="radio" name="paper" value="0.055" data-name="Matte Paper 120 Gsm">
+                <span class="paper-check" aria-hidden="true"></span>
+                <span class="paper-icon" aria-hidden="true"></span>
+                <span class="paper-name">Matte Paper 120 Gsm</span>
+                <span class="paper-meta">0.055 mm / halaman</span>
+              </label>
+
+              <label class="paper">
+                <input type="radio" name="paper" value="0.075" data-name="Matte Paper 150 Gsm">
+                <span class="paper-check" aria-hidden="true"></span>
+                <span class="paper-icon" aria-hidden="true"></span>
+                <span class="paper-name">Matte Paper 150 Gsm</span>
+                <span class="paper-meta">0.075 mm / halaman</span>
+              </label>
+
+              <label class="paper">
+                <input type="radio" name="paper" value="0.11" data-name="Art Cartoon 210 Gsm">
+                <span class="paper-check" aria-hidden="true"></span>
+                <span class="paper-icon" aria-hidden="true"></span>
+                <span class="paper-name">Art Cartoon 210 Gsm</span>
+                <span class="paper-meta">0.11 mm / halaman</span>
+              </label>
+
+              <label class="paper">
+                <input type="radio" name="paper" value="0.125" data-name="Art Carton 260 Gsm">
+                <span class="paper-check" aria-hidden="true"></span>
+                <span class="paper-icon" aria-hidden="true"></span>
+                <span class="paper-name">Art Carton 260 Gsm</span>
+                <span class="paper-meta">0.125 mm / halaman</span>
               </label>
             </div>
           </fieldset>
